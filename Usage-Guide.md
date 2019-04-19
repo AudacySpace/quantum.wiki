@@ -20,5 +20,5 @@ Quantum is a dockerized application and the contains the following services/appl
 
 ## Quantum UI
 Quantum UI consists of following components
-1. [User Management]
+1. [User Management](https://github.com/AudacySpace/quantum/wiki/User-Management)
 2. [Process Management]
