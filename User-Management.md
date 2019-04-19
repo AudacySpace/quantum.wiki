@@ -1,5 +1,3 @@
-# User Management
-
 ## User Login
 
 This is the first page of Quantum application where the user is asked to enter his Google credentials to login to the application. Currently, the user has to login using his/her google account. Our application uses [PassportJS](http://www.passportjs.org/) for Google authentication. To embed Google authentication into our application, there is a need to create OAuth 2.0 credentials following this [link](https://developers.google.com/adwords/api/docs/guides/authentication#webapp). 
