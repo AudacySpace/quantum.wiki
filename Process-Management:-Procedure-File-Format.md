@@ -27,7 +27,9 @@ Excel file must have the following columns.
 
 * Role: It is the user call sign permitted to complete a given step. This field is mandatory.
 * Content: It is the description of the given step. This field is mandatory.
-* Reference: It is the url to external references. This field is not mandatory and can be empty. Make sure the url is valid and accessible when you try it in a browser before adding it to the field. When you open a procedure instance, the link can be found when you click on 'Reference Link' in the step. 
+* Reference: It is the url to external references. This field is not mandatory and can be empty.
+    * Make sure the url is valid and accessible when you try it in a browser before adding it to the field. 
+    * When you open a procedure instance, the link can be found when you click on 'Reference Link' in the step. 
     * Note:You will find Reference Link option in the step only if you have added the url in the Reference column for that step.
 * Procedures: This field is not mandatory and can be empty if the step's content does not describe about it.
     * It can have index number of other procedures(mentioned in contents field of the step) to completed for completion of the step.
