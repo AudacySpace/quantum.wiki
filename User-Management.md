@@ -39,3 +39,11 @@ Following are the different roles and callsigns a user can have:
 * There can be more than one Mission Director in the application, but there should be at least one Mission Director at all times.
 * On click on this option, a modal is opened which displays a dropdown to select a user and below it are the allowed roles to be assigned for the user.
 * The Mission director can assign one or many roles to a user and click Save. These roles are then available for the user to switch.
+
+
+## User List
+
+* This feature is available on the Live Instance of a user.
+* Users are displayed as a line item on right side menu on a Live Instance page.
+* When clicked, a list of active users of this procedure is displayed. 
+* The list displays username with callsign.
