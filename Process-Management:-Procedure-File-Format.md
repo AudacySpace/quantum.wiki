@@ -1,6 +1,6 @@
 ## File Format
 
-* File must be of excel type or file extension has to be .xlsx . A sample procedure template can be found here.
+* File must be of excel type or file extension has to be .xlsx . A sample procedure template can be found [here](https://github.com/AudacySpace/quantum/blob/master/testfiles/1.1%20-%20Audacy%20Zero%20-%20Procedure%20Example.xlsx).
 * The workbook sheet should be named as Sheet1.
 
 ## File Name
