@@ -19,4 +19,4 @@ We encourage you to contribute to Quantum! Please check out the file [CONTRIBUTI
 Audacy was launched in 2015 by Stanford graduates, SpaceX veterans, and NASA award winners. Audacy delivers anytime and effortless space connectivity, advancing humanity to a new age of commerce, exploration and discovery. Connect online at https://audacy.space.
 
 ## License
-Quantum is released under the MIT License. For license (terms of use), please refer to the file [LICENSE](https://github.com/AudacySpace/quantum/blob/master/LICENSE).
+Quantum is released under the MIT License. For license (terms of use), please refer to the file [LICENSE](https://github.com/AudacySpace/quantum/blob/master/LICENSE.md).
